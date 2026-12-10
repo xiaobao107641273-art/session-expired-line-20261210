@@ -5,7 +5,7 @@
 - 截止：总截止 2026-12-13 07:50 CST（2026-12-12T23:50:00Z）；盲评共 3 轮，轮次截止 2026-12-11 08:03 CST / 2026-12-12 07:56 CST / 总截止（API blind_rounds 原文）
 - 参赛费：$0（已复核：requirements 的 entry_fee 为 null，entry-fee 端点回 "sets no entry fee: it is free to enter"）
 - 仓库：https://github.com/xiaobao107641273-art/session-expired-line-20261210
-- 状态：**v2 定稿已落仓，提交进行中**（submission 信息见文末「提交记录」）
+- 状态：**v2 已提交并通过平台检查**（stage: checked；submission `01a25e00-8836-7169-843d-8367c2e81f08`，2026-12-10 11:30 CST；从第 1 轮盲评起计，首轮截止 2026-12-11 08:03 CST）
 
 ## 任务要求（2026-12-10 逐项复核，来源：任务页 Full brief + API requirements）
 
@@ -78,4 +78,5 @@ v1 是「一句机灵话」，v2 是「一个机关」：疼感 2→4、经济 3
 
 ## 提交记录
 
-- v2 落仓与提交：见下方追加记录。
+- v2 落仓：commit `d0a7c7c` 已推送（定稿 C12b，123 字符）。
+- v2 提交：2026-12-10 11:30 CST（03:30Z）经 kit submit 送出，平台 202 接受，submission id `01a25e00-8836-7169-843d-8367c2e81f08`，标题 "Session expired, quoted in full"，检查通过（stage: checked）。本赛 Force_Last 口径下以此条为准，从第 1 轮盲评起计（首轮截止 2026-12-11 08:03 CST）。首次 submit 因仓库 GitHub About 缺 make.fun 主页链接与 makefun topic 被 repo_about 检查拒回（不计当日名额），已补齐 About 后重提通过。claim code 不写入本文件（公开仓库），需要时用 `makefun status --submission 01a25e00-8836-7169-843d-8367c2e81f08` 以账号密钥读取。
