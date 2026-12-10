@@ -10,11 +10,11 @@
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// The line. Setup states the notice; the punchline lands on the final words:
-// the login screen does not trust that you are you, because the only suspect
-// it can find types exactly like you do.
+// The line. It promises recovery, then quotes the draft back — and the draft
+// itself was cut off mid-sentence when the session died. The notice performs
+// the expiry it announces: setup, false hope, guillotine.
 const LINE =
-  "Your session has expired. Please log in again so we can make sure you're not the suspicious stranger who types exactly like you.";
+  "Your session has expired. Please log in again to recover your draft, which ends, in full: 'and the quarterly figures show—'";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, "utf8");
